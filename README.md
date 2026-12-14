@@ -20,7 +20,7 @@
 
 - <img align="left" width="25" height="25" src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f980.gif" alt="Crab"> &nbsp;&nbsp; Rust for embedded and Linux systems
 
-- <img align="left" width="25" height="25" src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f9e0.gif" alt="Brain"> &nbsp;&nbsp; Linux kernel and bootloader internals for board support
+- <img align="left" width="25" height="25" src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f4bb.gif" alt="Laptop"> &nbsp;&nbsp; Linux kernel and bootloader internals for board support
 
 ---
 
@@ -120,9 +120,5 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/gabriel-del-monte">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="30" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/gabriel_noda_">
-    <img src="https://img.shields.io/badge/instagram-%23dc2743.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" height="30" />
   </a>
 </p>
